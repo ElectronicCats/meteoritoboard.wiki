@@ -1,4 +1,5 @@
-# METEORITO BOARD
+![](https://github.com/ElectronicCats/meteoritoboard/raw/master/LogoMeteorito.png)
+# MANUAL METEORITO BOARD
 
 Manual v0.1
 
